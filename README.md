@@ -2,7 +2,7 @@
 
 Welcome to **JBSoftBox** – a software-sharing platform created and maintained by me! This project is focused on offering useful software tools for users to download and enjoy for free.
 
-🌐 **Website**: [jbsoftboxweb.github.io](https://jbsoftboxweb.github.io/JB-Softbox-web/))
+🌐 **Website**: [jbsoftboxweb.github.io](https://jbsoftboxweb.github.io/JB-Softbox-web/)
 
 ## 📦 What is JBSoftBox?
 
