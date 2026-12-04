@@ -1,65 +1,65 @@
-# JBSoftBox
+# 👋 Hi, I'm JB Softbox!
 
-Welcome to **JBSoftBox** – a software-sharing platform created and maintained by me! This project is focused on offering useful software tools for users to download and enjoy for free.
+### Developer • Creator • Founder of JB Softbox
 
-🌐 **Website**: [jbsoftboxweb.github.io](https://jbsoftboxweb.github.io/JB-Softbox-web/)
+Welcome to my GitHub profile! I'm a developer and creator who enjoys building useful, simple, and user-friendly software tools. Through **JB Softbox**, I aim to create practical digital solutions that make everyday tasks easier.
 
-## 📦 What is JBSoftBox?
-
-JBSoftBox is a personal project where I upload and manage my own software creations. Users can explore tools, download them for free, and provide feedback through email or forms. My goal is to share helpful apps and grow a user-friendly community.
-
-## 🛠️ Built With
-
-This repository and software platform use the following programming languages and tools:
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40"/>
-    <strong>Python</strong> 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦⬜⬜  (80%)  <br>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="40"/>
-    <strong>MySQL</strong>  🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜  (60%)  <br>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40"/>
-    <strong>PHP</strong>    🟨🟨🟨🟨🟨🟨🟨🟨⬜⬜⬜⬜⬜⬜⬜⬜  (55%)  <br>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="40"/>
-    <strong>HTML</strong>   🟥🟥🟥🟥🟥⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  (35%)  <br>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="40"/>
-    <strong>CSS</strong>    🟪🟪🟪🟪⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜  (25%)  <br>
-</p>
-
-## 👁️ GitHub Views
-
-<img src="https://komarev.com/ghpvc/?username=jbsoftboxweb&color=blue" alt="Profile views" />
-
-[![JB Softbox's GitHub stats](https://github-readme-stats.vercel.app/api?username=jbsoftboxweb&show_icons=true&theme=tokyonight)](https://github.com/jbsoftboxweb)
-
-## 💼 Business Model
-
-- **Software Distribution**
-- **Affiliate Monetization** through platforms like **Exe.io**
-- Planning future integration of **ads via PropellerAds**
-
-
-## 📬 Contact / Feedback
-
-I welcome feedback and suggestions! Feel free to contact me:
-
-- 🌐 Website Contact Form: [https://jbsoftbox.free.nf](https://jbsoftbox.free.nf)
-
-<p align="center">
-  <a href="https://wa.me/+94703640017" target="_blank"> <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/ </a> 
-  <a href="https://t.me/Jbsoftbox" target="_blank"> <img src="https://img.shields.io/badge/Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/> </a> 
-  <a href="mailto:www.jbsoftbox.sl@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/> </a> 
-</p>
-
-## 🛡️ Privacy Notice
-
-I collect basic user information (like **name and email**) through feedback forms for the purpose of communication and support. No data is sold or misused. Read more in the [Privacy Policy](https://jbsoftbox.free.nf/privacy-policy.html).
-
-## 🚀 How to Use
-
-1. Visit the website.
-2. Browse available software tools.
-3. Click the download button.
-4. Enjoy the software and leave feedback!
+- 💻 Building web-based tools and software projects
+- 🚀 Learning, experimenting, and improving through real-world projects
+- 🎨 Interested in clean design and user-friendly experiences
+- 🌱 Always exploring new technologies and ideas
+- 🤝 Open to collaboration, suggestions, and new opportunities
 
 ---
 
-> © JBSoftBox – All rights reserved. Thank you for supporting this project!
+## 🚀 Featured Project
+
+### 🖼️ JB Image Converter
+
+A browser-based image conversion tool designed to make image conversion and optimization simple and convenient.
+
+**Highlights:**
+
+- Convert images into supported formats such as PNG, JPG, WEBP, and BMP
+- Support for multiple image inputs, including GIF, TIFF, and HEIC/HEIF where supported
+- Batch image processing
+- Image compression and quality control
+- Image resizing
+- Drag-and-drop file selection
+- Download converted files together as a ZIP archive
+
+🔗 [**View JB Image Converter Repository**](https://github.com/jbsoftboxweb/jb-image-converter)
+
+> Note: Available conversion options depend on browser support and the project's current implementation.
+
+---
+
+## 🛠️ Technologies & Tools
+
+\<p>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">   \<img src="[https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge\&logo=githubpages\&logoColor=white)" alt="GitHub Pages"> \</p>
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=jbsoftboxweb&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=jbsoftboxweb\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics">   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jbsoftboxweb&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jbsoftboxweb\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages"> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=jbsoftboxweb&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=jbsoftboxweb\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak"> \</p>
+
+---
+
+## 🌐 Connect With JB Softbox
+
+\<p>   \<a href="[https://www.instagram.com/jbsoftbox/](https://www.instagram.com/jbsoftbox/)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram">   \</a>   \<a href="[https://www.facebook.com/share/14wFEbciEPG/](https://www.facebook.com/share/14wFEbciEPG/)">     \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" alt="Facebook">   \</a>   \<a href="[https://github.com/jbsoftboxweb](https://github.com/jbsoftboxweb)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">   \</a> \</p>
+
+---
+
+## 💡 My Goal
+
+I believe technology should be useful, accessible, and easy to use. My goal is to keep learning, build meaningful projects, and grow **JB Softbox** into a place for practical software and digital solutions.
+
+### ⭐ Thanks for visiting my profile!
+
+If you find my projects useful, consider giving them a ⭐ on GitHub. Your support and feedback are always appreciated!
+
+**Made with ❤️ by JB Softbox**
