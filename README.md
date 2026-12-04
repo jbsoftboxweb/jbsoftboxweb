@@ -86,6 +86,7 @@ A browser-based image conversion tool developed under the JB Softbox brand.
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+[![Scratch](https://img.shields.io/badge/Scratch-F9A03C?style=for-the-badge&logo=scratch&logoColor=white)](https://scratch.mit.edu/users/JBsoftbox/)
 
 ---
 
