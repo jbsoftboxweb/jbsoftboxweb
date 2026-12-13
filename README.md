@@ -3,7 +3,7 @@
 <h1 align="center">👋 Welcome to JB Softbox!</h1>
 
 <p align="center">
-  <b> Software Development • Web Technology • Creative Solutions </b>
+   Software Development • Web Technology • Creative Solutions 
 </p>
 
 <p align="center">
