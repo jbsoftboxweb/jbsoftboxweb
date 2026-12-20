@@ -45,36 +45,25 @@ I'm passionate about technology, programming, and creating useful digital soluti
 
 ## 🌟 Featured Project
 
-### 🖼️ JB Image Converter
+### 🔀 JB FlowCode
 
-A browser-based image conversion tool developed under the JB Softbox brand.
+A browser-based visual flowchart editor developed under the JB Softbox brand, designed to help beginners understand programming logic before learning Python.
 
-- Convert images between supported formats.
-- Batch image processing.
-- Image compression and quality control.
-- Image resizing.
-- Download converted images.
+- Create flowcharts using drag-and-drop blocks.
+- Start, End, Input and Output blocks.
+- Process, If/Else decision and While/Repeat loop blocks.
+- Connect blocks using directional arrows.
+- Edit blocks and manage connections.
+- Zoom, pan and navigate using the interactive minimap.
+- Save and load projects using browser local storage.
+- Import and export flowcharts as JSON files.
+- Export complete flowcharts as PNG images.
+- Responsive design with no installation required.
 
-**Technologies:** HTML, CSS and JavaScript.
+**Technologies:** HTML, CSS, JavaScript and Vite.
 
-[![View Project](https://img.shields.io/badge/VIEW%20PROJECT-JB%20Image%20Converter-155EEF?style=for-the-badge&logo=github)](https://github.com/jbsoftboxweb/jb-image-converter)
-
-### 🧮 JB Smart Calculator
-
-A modern Python-based calculator application developed under the JB Softbox brand, featuring a futuristic cyber-inspired interface.
-
-- Perform basic mathematical calculations.
-- Addition, subtraction, multiplication and division.
-- Percentage and power calculations.
-- Interactive calculator keypad.
-- Keyboard input support.
-- Calculation history.
-- Modern cyber-themed interface.
-- Online access through Streamlit Community Cloud.
-
-**Technologies:** Python and Streamlit.
-
-[![LIVE DEMO](https://img.shields.io/badge/LIVE%20DEMO-JB%20Smart%20Calculator-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://jb-smart-calculator-sbe38wckchdgp2ru6rcaez.streamlit.app/) [![View Project](https://img.shields.io/badge/VIEW%20PROJECT-JB%20Smart%20Calculator-155EEF?style=for-the-badge&logo=github)](https://github.com/jbsoftboxweb/JB-Smart-Calculator)
+[![Live Demo](https://img.shields.io/badge/LIVE%20DEMO-JB%20FlowCode-2EA44F?style=for-the-badge&logo=github)](https://jbsoftboxweb.github.io/jb-flowcode/)
+[![View Project](https://img.shields.io/badge/VIEW%20PROJECT-JB%20FlowCode-155EEF?style=for-the-badge&logo=github)](https://github.com/jbsoftboxweb/jb-flowcode)
 
 ---
 
