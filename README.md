@@ -98,12 +98,17 @@ A browser-based visual flowchart editor developed under the JB Softbox brand, de
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=jbsoftboxweb&show_icons=true&theme=tokyonight&hide_border=true)
+<p>
+  <img src="https://github-stats-extended.vercel.app/api?username=jbsoftboxweb&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=21600" alt="GitHub Stats" />
+</p>
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=jbsoftboxweb&layout=compact&theme=tokyonight&hide_border=true)
+<p>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=jbsoftboxweb&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=21600" alt="Top Languages" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=jbsoftboxweb&theme=tokyonight&hide_border=true)
-
+<p>
+  <img src="https://streak-stats.demolab.com?user=jbsoftboxweb&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 ---
 
 ### 🌐 Connect With Me
